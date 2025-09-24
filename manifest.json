@@ -1,0 +1,12 @@
+{
+  "name": "Driver Absensi",
+  "short_name": "AbsenDriver",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#27ae60",
+  "icons": [
+    { "src": "https://iili.io/KcksgK7.jpg", "sizes": "192x192", "type": "image/png" },
+    { "src": "https://iili.io/KcksgK7.jpg", "sizes": "512x512", "type": "image/png" }
+  ]
+}
